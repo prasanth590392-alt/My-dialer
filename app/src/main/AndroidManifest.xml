@@ -9,6 +9,7 @@
 
     <application
         android:label="My Dialer"
+        android:icon="@android:drawable/sym_call_outgoing"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
 
         <activity
@@ -46,7 +47,3 @@
 
     </application>
 </manifest>
-    <application
-        android:label="My Dialer"
-        android:icon="@android:drawable/sym_call_outgoing"
-        android:theme="@android:style/Theme.Material.Light.NoActionBar">
